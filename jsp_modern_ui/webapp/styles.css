@@ -1,0 +1,4 @@
+
+body { animation: fadein 0.7s ease-in; }
+.card { border-radius: 18px !important; }
+@keyframes fadein { from {opacity:0;} to {opacity:1;} }

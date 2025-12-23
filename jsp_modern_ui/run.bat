@@ -1,0 +1,3 @@
+@echo off
+echo Starting Jetty Runner Modern UI Project...
+java -jar jetty/jetty-runner.jar --port 8080 webapp
